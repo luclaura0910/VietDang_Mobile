@@ -1,0 +1,39 @@
+{
+    "compilerOptions": {
+        "target": "es2017",
+        "allowSyntheticDefaultImports": true,
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "noEmit": true,
+        "esModuleInterop": true,
+        "module": "ESNext",
+        "moduleResolution": "node",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "jsx": "react-native",
+        "sourceMap": true,
+        "baseUrl": ".",
+        "noEmitOnError": true,
+        "noUnusedLocals": true,
+        "pretty": true,
+        "noImplicitReturns": true,
+        "stripInternal": true,
+        "noUnusedParameters": true,
+        "newLine": "lf",
+        "declaration": false,
+        "strict": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitAny": false,
+        "alwaysStrict": true,
+        "strictNullChecks": true,
+        "paths": {
+            "@/*": ["./src/*"],
+            "@screen/*": ["./src/screens/*"]
+        }
+    },
+    "exclude": ["node_modules", "babel.config.js", "metro.config.js"],
+    "include": ["**/*.ts", "**/*.tsx", "**/*.d.ts", "**/*.js", "**/*.jsx"],
+    "extends": "@tsconfig/react-native/tsconfig.json"
+}

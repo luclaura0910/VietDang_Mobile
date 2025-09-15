@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "JayFong.generate-index",
+        "joostlubach.js-index",
+        "dbaeumer.vscode-eslint",
+        "streetsidesoftware.code-spell-checker",
+        "oouo-diogo-perdigao.docthis",
+        "ms-vscode.vscode-typescript-next",
+        "esbenp.prettier-vscode",
+        "msjsdiag.vscode-react-native",
+        "ChakrounAnas.turbo-console-log"
+    ]
+}

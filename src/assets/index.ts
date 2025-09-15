@@ -1,0 +1,5 @@
+export * from './images'
+export * from './lottie'
+export * from './svg'
+export {default as icChat} from './icChat'
+export {default as icSend} from './icSend'

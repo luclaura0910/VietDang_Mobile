@@ -1,0 +1,10 @@
+export {default as ContinueIcon} from './continue';
+export {default as UpdateIcon} from './update';
+export {default as CreateIcon} from './create';
+export {default as LoginIcon} from './login';
+export {default as CheckIcon} from './check';
+export {default as ShareIcon} from './share';
+export {default as SaveIcon} from './save';
+export {default as SendIcon} from './send';
+export {default as EditIcon} from './edit';
+export * from './common/commonIcon';

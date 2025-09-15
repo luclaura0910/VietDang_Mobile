@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">150.95.109.67</domain>
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">beta.api.dentgo.vn</domain>
+        <domain includeSubdomains="true">api.dentgo.vn</domain>
+        <domain includeSubdomains="true">dev.api.dentgo.vn</domain>
+        <trust-anchors>
+            <certificates src="user"/>
+            <certificates src="system"/>
+            <certificates src="@raw/servertest"/>
+            <certificates src="@raw/rootca"/>
+            <certificates src="@raw/chain_rootca_bundle"/>
+            <certificates src="@raw/chainca1"/>
+            <certificates src="@raw/chainca2"/>
+            <certificates src="@raw/server"/>
+            <certificates src="@raw/servertestvd"/>
+        </trust-anchors>
+    </domain-config>
+</network-security-config>

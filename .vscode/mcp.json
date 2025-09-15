@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "RadonAi": {
+      "url": "http://127.0.0.1:63280/mcp",
+      "type": "http",
+      "headers": {
+        "nonce": "adf06b68-02cc-480b-9c28-31178fdf976d"
+      }
+    }
+  }
+}

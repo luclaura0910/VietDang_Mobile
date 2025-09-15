@@ -1,0 +1,121 @@
+{
+  "project_info": {
+    "project_number": "531178727131",
+    "project_id": "vietdangmobile",
+    "storage_bucket": "vietdangmobile.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531178727131:android:42488e55a087c4049c4efe",
+        "android_client_info": {
+          "package_name": "com.vietdang"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531178727131-vpgneticn91pee6iev9ul3fr43s4l6t1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG4hhwpU-DhzheqWRePtKut5Vhv80Z7y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531178727131-vpgneticn91pee6iev9ul3fr43s4l6t1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "531178727131-5d93fb11fed5pgeasqclclgd6g1q4vqo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vietdang.mobileapp",
+                "app_store_id": "6444551808"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531178727131:android:7e3818cb71f35f829c4efe",
+        "android_client_info": {
+          "package_name": "com.vietdang.dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531178727131-vpgneticn91pee6iev9ul3fr43s4l6t1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG4hhwpU-DhzheqWRePtKut5Vhv80Z7y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531178727131-vpgneticn91pee6iev9ul3fr43s4l6t1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "531178727131-5d93fb11fed5pgeasqclclgd6g1q4vqo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vietdang.mobileapp",
+                "app_store_id": "6444551808"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531178727131:android:591b7d26fce3611f9c4efe",
+        "android_client_info": {
+          "package_name": "com.vietdang.staging"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531178727131-vpgneticn91pee6iev9ul3fr43s4l6t1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG4hhwpU-DhzheqWRePtKut5Vhv80Z7y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531178727131-vpgneticn91pee6iev9ul3fr43s4l6t1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "531178727131-5d93fb11fed5pgeasqclclgd6g1q4vqo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vietdang.mobileapp",
+                "app_store_id": "6444551808"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
